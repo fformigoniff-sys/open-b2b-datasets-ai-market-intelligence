@@ -1,16 +1,16 @@
 Dominio,Status_HTTP,Server_Header,Content_Type,Tempo_Risposta_ms
-shopify.com,301,cloudflare,text/html; charset=UTF-8,56
-stripe.com,200,nginx,text/html; charset=utf-8,240
-woocommerce.com,200,nginx,text/html; charset=UTF-8,73
-notion.so,301,cloudflare,text/html; charset=UTF-8,63
-hubspot.com,301,cloudflare,text/html; charset=UTF-8,49
-klaviyo.com,301,AmazonS3,text/html,66
-canva.com,301,cloudflare,text/html; charset=UTF-8,77
-linear.app,200,cloudflare,text/html; charset=utf-8,110
-figma.com,301,Cloudflare/Protected,text/html,250
-intercom.com,301,AmazonS3,text/html,121
-webflow.com,200,Cloudflare/Protected,text/html; charset=utf-8,209
-squarespace.com,301,Squarespace,text/html,83
-airtable.com,301,Tengine,text/plain; charset=utf-8,133
-miro.com,200,Cloudflare/Protected,text/html,182
-slack.com,200,Apache,text/html; charset=utf-8,106
+shopify.com,301,cloudflare,text/html; charset=UTF-8,95
+stripe.com,200,nginx,text/html; charset=utf-8,271
+woocommerce.com,200,nginx,text/html; charset=UTF-8,94
+notion.so,301,cloudflare,text/html; charset=UTF-8,91
+hubspot.com,301,cloudflare,text/html; charset=UTF-8,71
+klaviyo.com,301,AmazonS3,text/html,87
+canva.com,301,cloudflare,text/html; charset=UTF-8,87
+linear.app,200,cloudflare,text/html; charset=utf-8,114
+figma.com,301,Cloudflare/Protected,text/html,242
+intercom.com,301,AmazonS3,text/html,69
+webflow.com,200,Cloudflare/Protected,text/html; charset=utf-8,222
+squarespace.com,301,Squarespace,text/html,96
+airtable.com,301,Tengine,text/plain; charset=utf-8,112
+miro.com,200,Cloudflare/Protected,text/html,237
+slack.com,200,Apache,text/html; charset=utf-8,130
